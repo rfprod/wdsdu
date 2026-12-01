@@ -2,7 +2,6 @@
   "recommendations": [
     "sadesyllas.vscode-workspace-switcher",
     "editorconfig.editorconfig",
-    "shd101wyy.markdown-preview-enhanced",
     "foxundermoon.shell-format",
     "timonwong.shellcheck",
     "esbenp.prettier-vscode",
