@@ -1,11 +1,10 @@
 {
   "files.encoding": "utf8",
-  "workbench.iconTheme": "material-icon-theme",
   "[json]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[sh]": {
-    "editor.defaultFormatter": "timonwong.shellcheck"
+    "editor.defaultFormatter": "foxundermoon.shell-format"
   },
   "[shellscript]": {
     "editor.defaultFormatter": "foxundermoon.shell-format"
@@ -14,33 +13,28 @@
     "editor.defaultFormatter": "foxundermoon.shell-format"
   },
   "editor.codeActionsOnSave": {
-    "source.organizeImports": false
+    "source.organizeImports": "never"
   },
   "editor.formatOnPaste": true,
   "editor.formatOnSave": true,
   "files.autoSave": "afterDelay",
-  "files.autoSaveDelay": 5000,
-  "files.hotExit": "onExit",
+  "files.autoSaveDelay": 1500,
   "files.trimTrailingWhitespace": true,
   "shellcheck.customArgs": ["-x"],
   "shellcheck.enable": true,
   "shellcheck.enableQuickFix": false,
   "shellcheck.exclude": [],
-  "shellcheck.executablePath": "shellcheck",
-  "shellcheck.ignoreFileSchemes": ["git", "gitfs"],
+  "shellcheck.executablePath": "/usr/bin/shellcheck",
   "shellcheck.ignorePatterns": {
     "**/.git/objects/**": true,
     "**/.git/subtree-cache/**": true
   },
   "shellcheck.run": "onType",
-  "shellcheck.useWSL": false,
   "shellcheck.useWorkspaceRootAsCwd": true,
   "yaml.format.enable": true,
   "yaml.format.singleQuote": true,
   "yaml.format.bracketSpacing": true,
-  "yaml.format.proseWrap": true,
-  "yaml.format.printWidth": true,
-  "yaml.validate": true,
-  "yaml.hover": true,
-  "yaml.completion": true
+  "yaml.format.proseWrap": "always",
+  "yaml.format.printWidth": 140,
+  "yaml.validate": true
 }
